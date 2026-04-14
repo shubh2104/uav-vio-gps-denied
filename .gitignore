@@ -1,0 +1,45 @@
+
+### **Step 3: Create .gitignore**
+
+```bash
+cat > .gitignore << 'EOF'
+# C++ build files
+*.o
+*.so
+*.a
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# ROS2 specific
+build/
+install/
+log/
+.colcon/
+devel/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Datasets (too large)
+datasets/euroc/
+datasets/custom/*.bag
+
+# Results
+results/*.csv
+results/plots/
+
+# System
+.DS_Store
+EOF

@@ -1,0 +1,26 @@
+# Unscented Kalman Filter Parameters
+
+ukf:
+  alpha: 1e-3
+  beta: 2.0
+  kappa: 0.0
+  
+  process_noise:
+    velocity: 0.1
+    gyro_bias: 0.01
+    accel_bias: 0.01
+  
+  measurement_noise:
+    position: 0.01
+    orientation: 0.01
+    velocity: 0.05
+  
+  initial_covariance:
+    position: 1.0
+    velocity: 1.0
+    orientation: 0.1
+    gyro_bias: 0.01
+    accel_bias: 0.01
+  
+  frequency: 100.0
+  max_iterations: 10

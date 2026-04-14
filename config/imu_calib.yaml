@@ -1,0 +1,22 @@
+# IMU Calibration Parameters
+
+imu:
+  accelerometer_noise_density: 0.0002
+  gyroscope_noise_density: 0.00016
+  accelerometer_bias_random_walk: 0.00003
+  gyroscope_bias_random_walk: 0.000022
+  accelerometer_saturation: 176.0
+  gyroscope_saturation: 7.33
+
+imu_to_body:
+  R:
+    - [1, 0, 0]
+    - [0, 1, 0]
+    - [0, 0, 1]
+  
+  t:
+    - [0]
+    - [0]
+    - [0]
+
+gravity_magnitude: 9.81
